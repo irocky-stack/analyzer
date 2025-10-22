@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GitHub Repo Analyzer",
+  "description": "An intelligent application that uses Gemini to analyze a GitHub repository's README file, providing a summary, key features, tech stack, and suggestions for improvement.",
+  "requestFramePermissions": []
+}
